@@ -1,0 +1,82 @@
+Self-Appraisal – DevOps / Platform Engineer
+
+Team: GenAI / Platform Engineering
+Organization: IDFC FIRST Bank
+
+1. Creating Impact
+
+During this appraisal period, I have contributed to multiple strategic initiatives across the GenAI ecosystem by enabling reliable infrastructure, accelerating application delivery, improving platform readiness, and supporting cross-functional teams.
+
+Key contributions:
+
+GenAI Application Enablement: Actively collaborated with the Data Science (DS) team in building, configuring, supporting, and deploying GenAI application pipelines. Helped bridge the gap between development and deployment by providing the necessary DevOps infrastructure, CI/CD support, environment configurations, and deployment assistance.
+Phoenix GenAI – Disaster Recovery (DR): Played an important role in setting up the Disaster Recovery environment for the Phoenix GenAI platform, contributing towards improved platform resilience, business continuity, and infrastructure preparedness.
+EKS Cluster Upgrades: Worked on upgrading the EKS clusters for both Phoenix and Osfin projects, helping maintain platform stability, improve infrastructure reliability, and keep the Kubernetes environment aligned with supported versions and operational requirements.
+Zerve Platform Onboarding: Took ownership of onboarding the Zerve platform by building its Proof of Concept (POC) setup and establishing the development environment from scratch. This enabled the team to evaluate and explore the platform's capabilities for potential adoption.
+Osfin Project Enablement: Designed and implemented the Config Portal for the Osfin project and successfully onboarded all required environments. This streamlined environment configuration and provided a centralized approach to managing project-specific configurations.
+
+Through these initiatives, I have helped accelerate project execution, improve platform readiness, and enable teams to focus more on application development and business outcomes.
+
+2. Technical Excellence
+
+I consistently focused on applying strong technical practices while managing infrastructure and platform engineering responsibilities across multiple projects.
+
+Key contributions:
+
+Demonstrated hands-on expertise in AWS and Kubernetes, particularly in managing and upgrading EKS clusters across Phoenix and Osfin.
+Worked on building infrastructure and deployment pipelines to support GenAI application development and production deployment requirements.
+Contributed to designing and establishing the Phoenix GenAI DR infrastructure, keeping availability and resilience in mind.
+Built the Zerve POC and development environment from the ground up, demonstrating the ability to independently understand platform requirements and translate them into working infrastructure.
+Implemented the Osfin Config Portal to simplify configuration management and improve the overall platform experience.
+Worked across multiple project environments, understanding their individual infrastructure requirements and ensuring smooth onboarding, deployment, and operational support.
+Focused on troubleshooting, resolving infrastructure-related challenges, and providing timely support to development and Data Science teams.
+
+I have continuously worked towards strengthening my technical capabilities, adopting platform engineering best practices, and delivering solutions that are scalable, reliable, and maintainable.
+
+3. Automation and Process Improvements
+
+Automation has been one of my key focus areas, with the objective of reducing manual intervention, improving operational efficiency, and creating repeatable processes.
+
+Key contributions:
+
+Osfin Config Portal: Implemented a centralized configuration portal to simplify and streamline configuration management across different environments.
+Environment Onboarding: Standardized and streamlined the onboarding of all Osfin environments, reducing dependency on repetitive manual configuration activities.
+GenAI Deployment Pipelines: Supported the DS team in building and improving application pipelines, enabling more structured and repeatable deployment workflows.
+Infrastructure Standardization: Worked towards maintaining consistent infrastructure configurations across Phoenix and Osfin environments.
+Platform Setup Automation: Established the Zerve POC and development environment from scratch with a focus on creating a structured and reusable setup.
+Operational Efficiency: Identified opportunities to simplify recurring DevOps activities and improve the overall deployment and infrastructure management process.
+
+My focus has been on building reusable solutions rather than relying on one-time manual activities, thereby improving consistency, reducing operational overhead, and enabling faster delivery.
+
+4. Ownership and Collaboration
+
+Apart from technical execution, I have taken ownership of multiple parallel initiatives across the GenAI ecosystem and supported teams in achieving their project objectives.
+
+Collaborated closely with Data Science teams to understand their infrastructure and deployment requirements and provide end-to-end DevOps support.
+Managed and contributed to multiple projects, including Phoenix GenAI, Osfin, and Zerve, while balancing priorities and delivery timelines.
+Took ownership of setting up new environments and platforms, including Zerve and the Phoenix DR environment.
+Proactively supported infrastructure upgrades, troubleshooting, deployment activities, and environment onboarding.
+Worked closely with stakeholders and development teams to ensure infrastructure requirements were addressed and project deliverables were not blocked by platform dependencies.
+
+I believe my ability to manage multiple initiatives, work independently, and collaborate across teams has helped improve overall delivery efficiency.
+
+5. Overall Summary and Self-Assessment
+
+During this appraisal period, I have contributed significantly to strengthening the DevOps and platform engineering capabilities of the GenAI ecosystem at IDFC FIRST Bank.
+
+My contributions span across infrastructure modernization, disaster recovery preparedness, GenAI application enablement, platform onboarding, Kubernetes upgrades, and automation.
+
+Some of my key achievements include:
+
+Enabled the Data Science team in building and deploying GenAI applications through infrastructure and pipeline support.
+Contributed to setting up the Phoenix GenAI Disaster Recovery environment.
+Successfully worked on EKS cluster upgrades for Phoenix and Osfin.
+Built the Zerve POC and development environment from scratch, enabling platform onboarding.
+Designed and implemented the Osfin Config Portal and onboarded all project environments.
+Focused on automation, standardization, and reusable platform solutions to improve operational efficiency.
+
+Going forward, I aim to further strengthen platform engineering capabilities by focusing on greater automation, scalable infrastructure, robust CI/CD practices, observability, reliability engineering, and operational excellence.
+
+I also intend to take increased ownership of platform architecture and engineering initiatives, contribute to the adoption of emerging GenAI technologies, and help build a more resilient, scalable, and automation-driven GenAI ecosystem.
+
+Overall, I believe I have made valuable contributions through technical execution, ownership, collaboration, and continuous improvement, while supporting multiple strategic projects and enabling the successful delivery of GenAI initiatives.
